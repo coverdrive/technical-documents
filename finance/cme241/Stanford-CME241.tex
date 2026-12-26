@@ -100,7 +100,7 @@
  % Your institution for the title page
 }
 
-\date{Winter 2026} % Date, can be changed to a custom date
+\date{Winter 2027} % Date, can be changed to a custom date
 
 \begin{document}
 \begin{frame}
@@ -125,11 +125,10 @@
 \item 10 years at Goldman Sachs (NY) {\em Rates/Mortgage Derivatives} Trading
 \item 4 years at Morgan Stanley as {\em Managing Director - Market Modeling}
 \item 6 years at Target, leading it's AI/Data Science capabilities
-\item Currently EVP AI at o9 (Enterprise AI software company)
+\item Currently CTO of o9 (Enterprise AI software company)
 \item Teaching experience: Mathematics, Comp Sci, AI, Finance
 \end{itemize}
 \end{frame}
-
 
 \begin{frame}
 \frametitle{Requirements and Setup}
@@ -142,32 +141,67 @@
 \item Basic familiarity with Pricing, Portfolio Mgmt and Algo Trading, but we will do an overview of the requisite Finance/Economics
 \item No background required in MDP, DP, RL (we will cover from scratch)
 \end{itemize}
-\item Register for the \href{https://edstem.org/us/courses/90295}{\underline{\textcolor{blue}{course on Ed Discussion}}}
+\item Register for the \href{https://edstem.org/us/courses/109530}{\underline{\textcolor{blue}{course on Ed Discussion}}}
 \item Install Python 3 and supporting IDE/tools (eg: VS Code, Jupyter)
 \item Install LaTeX/Markdown and supporting editor for tech writing
-\item \href{https://www.amazon.com/Foundations-Reinforcement-Learning-Applications-Finance-ebook/dp/B0BJTR8D5L}{\underline{\textcolor{blue}{Get the course textbook}}} or \href{https://stanford.edu/~ashlearn/RLForFinanceBook/book.pdf}{\underline{\textcolor{blue}{download the PDF version}}}
+\item \href{https://www.amazon.com/dp/B0BS1C266D}{\underline{\textcolor{blue}{Get the course textbook}}} or \href{https://stanford.edu/~ashlearn/RLForFinanceBook/book.pdf}{\underline{\textcolor{blue}{download the PDF version}}}
 \item Assignments and code in the textbook based on \href{https://github.com/TikhonJelvis/RL-Book}{\underline{\textcolor{blue}{this open-source code}}}
-\item {\em Fork} this repo and get set up to use this code in assignments
-\item Create separate directories for each assignment for CA \href{mailto:cyc2152@stanford.edu}{\underline{\textcolor{blue}{Catherine Chen}}} to review
-\item Send Catherine your forked repo URL and {\em git push} by due dates
+\item \emph{Fork} this repo and get set up to use this code in assignments
+\item Create separate directories for each assignment for CA \href{mailto:evrobert@stanford.edu}{\underline{\textcolor{blue}{Evan Robert}}} to review
+\item Send Evan your forked repo URL and {\em git push} by due dates
 \end{itemize}
 \end{frame}
+
+\begin{frame}
+\frametitle{Why Learn RL From First Principles in the Age of A.I.?}
+\pause
+\begin{itemize}[<+->]
+\item A.I. can now produce sophisticated mathematics, algorithms, and even end-to-end systems
+\item This makes deep foundations more important, not less
+\item Tools make us feel we understand something before we actually do
+\item Reading a derivation is not the same as \textbf{reconstructing it}; using a library is not the same as \textbf{understanding what it implements}
+\item We derive the \textbf{core math and algorithms from first principles}
+\item We implement models and algorithms from scratch
+\item The real test: \textbf{close the book, put A.I. away, and write it yourself}
+\end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+\frametitle{Using A.I. in CME 241}
+\pause
+\begin{itemize}[<+->]
+\item \textbf{Use A.I. to learn:} explain, quiz, challenge, clarify, suggest examples
+\item \textbf{Try first:} use A.I. after you have made a serious attempt
+\item \textbf{Use A.I. as a critic:} help find gaps or mistakes in your reasoning
+\item \textbf{Do the core work yourself:} derive the mathematics, write the code
+\item Do not use A.I. to produce assignment solutions or code
+\item Do not use high-level libraries for the algorithms we study: \\ \textbf{Implement them yourself!}
+\end{itemize}
+
+\vspace{0.15cm}
+\begin{center}
+\textbf{Learn it $\rightarrow$ Put the tools away $\rightarrow$ Reconstruct it}
+\end{center}
+\end{frame}
+
 
 
 \begin{frame}
 \frametitle{Housekeeping}
 \pause
 \begin{itemize}[<+->]
-\item Lectures: Wed \& Fri 4:30pm-5:50pm at Gates B12
+\item Lectures: Wed \& Fri 4:30pm-5:50pm at \href{https://campus-map.stanford.edu/?srch=McMurtry+Art+Building+350}{\underline{\textcolor{blue}{McMurtry 350}}}
 \item Office Hours:
 \begin{enumerate}
-	\item  Ashwin: 2:30pm-4:00pm Fri (or by appointment) in ICME Mezzanine, room M05 (within Huang Engg Bldg)
-	\item  Catherine: poll will be sent out on Ed (or by appointment)
+\item Ashwin: 2:30pm-4:00pm Fri (or by appointment) in \href{https://maps.stanford.edu/ada/building-ada.cfm?FACIL_ID=04-080}{\underline{\textcolor{blue}{Huang Engineering Center (475 Via Ortega)}}}, ICME Mezzanine Level, Room M05.
+\item Evan: poll will be sent out on Ed (or by appointment)
 \end{enumerate}
 \item Course Web Site: \href{http://cme241.stanford.edu}{\underline{\textcolor{blue}{cme241.stanford.edu}}}
-\item Ask Questions and engage in Discussions on \href{https://edstem.org/us/courses/90295}{\underline{\textcolor{blue}{Ed Discussion}}}
+\item Ask Questions and engage in Discussions on \href{https://edstem.org/us/courses/109530/discussion}{\underline{\textcolor{blue}{Ed Discussion}}}
 \item Note: This course is listed as CME 241 as well as MS\&E 346
-\item Any accommodations: Please reach out to me or Catherine as soon as possible
+\item Any accommodations: Please reach out to me or Evan as soon as possible
 \end{itemize}
 \end{frame}
 
@@ -176,23 +210,24 @@
 \frametitle{Resources and Success Tips}
 \pause
 \begin{itemize}[<+->]
-\item Course based on my \href{http://stanford.edu/~ashlearn/RLForFinanceBook/book.pdf}{\underline{\textcolor{blue}{RL For Finance book}}}
-\item Slides available for each lecture (``guided tour'' of respective chapter)
-\item Code in my book based on \href{https://github.com/TikhonJelvis/RL-Book}{\underline{\textcolor{blue}{this open-source code}}}
-\item Reading this code as important as reading the theory 
-\item All resources organized on the \href{http://cme241.stanford.edu}{\underline{\textcolor{blue}{course web site}}} (``source of truth'')
-\item Today: Overview of course topics and getting a general flavor
-\item How to succeed in this course:
-\begin{itemize}
-\item {\bf Attend lectures}
-\item Lectures' {\bf Guided Tours} are more efficient for learning (than book)
-\item {\bf Ask questions} during class, on Ed, and during office hours
-\item Learn by {\bf writing} (code and math)
-\item Learn by {\bf observing code design} of modules in book's git repo
-\item Investments in {\bf first few weeks} vital (foundations for 2nd half)
-\end{itemize}
+
+\item \textbf{\href{http://stanford.edu/~ashlearn/RLForFinanceBook/book.pdf}{\underline{\textcolor{blue}{Textbook}}}}: primary source for theory, mathematics, and code
+\item \textbf{Lecture slides:} guided tour of each chapter
+\item \textbf{\href{https://github.com/TikhonJelvis/RL-Book}{\underline{\textcolor{blue}{Github Repo}}}}: reference implementation and code design
+\item \textbf{\href{http://cme241.stanford.edu}{\underline{\textcolor{blue}{Course Web Site}}}} source of truth for all resources
+
+\vspace{0.5cm}
+
+\item Attend lectures and stay engaged
+\item Ask questions in class, on Ed, and in office hours
+\item Study the code alongside the mathematics
+\item \textbf{Learn by writing:} derive the math, implement the algorithms
+\item \textbf{Practice from memory:} close the book and reconstruct what you learned
+\item \textbf{Invest early:} the foundations drive the second half of the course
+
 \end{itemize}
 \end{frame}
+
 
 \begin{frame}
 	\frametitle{Grading}
@@ -200,35 +235,29 @@
 	\begin{itemize}[<+->]
 		\item Breakdown
 		\begin{itemize}
-			\item 45\% {\em Group Assignments} (Mix of Math and Programming)
-			\item 50\% {\em Course Project} (Idea Creativity, Proof-of-Concept, Practical Problem, Presentation)
-                \item 5\% {\em Attendance} (18/20 Minimum Lecture Attendance)
+			\item 30\% {\em Group Assignments} (Mix of Math and Programming)
+			\item 25\% {\em Paper-and-Pen In-person Midterm Exam} (Tests understanding of Theory, Programming and Modeling)
+			\item 40\% {\em Paper-and-Pen In-person Final Exam} (Tests understanding of Theory, Programming and Modeling)
+                         \item 5\% {\em Attendance} (18/20 Minimum Lecture Attendance)
 		\end{itemize}
 	
 		\item Assignments
 		\begin{itemize}
-			\item 3 assignments total, each worth 15\% and graded based on accuracy
-                \item Can be completed in groups of up to 3 (single repository)
+			\item 3 assignments total, each worth 10\% and graded based on accuracy
+                         \item Can be completed in groups of up to 3 (single repository)
 			\item 3 free late days, -10\% for each late day thereafter
-		\end{itemize}
-	
-		\item Course Project
-		\begin{itemize}
-			\item Design a problem specialization within the space of {\em Personal Finance}
-			\item Group size of at most 3, can be same group as assignments
-			\item Delivery in 3 phases as described in detail in this \href{https://github.com/coverdrive/technical-documents/blob/master/finance/cme241/Project-Winter2026.pdf}{\underline{\textcolor{blue}{project guidance doc}}}
 		\end{itemize}
 	\end{itemize}
 \end{frame}
 
 \begin{frame}
-\frametitle{Stanford Honor Code - Assignments and Project}
+\frametitle{Stanford Honor Code - Assignments}
 \pause
 \begin{itemize}[<+->]
 \item You can discuss approaches among your group members, not with other students outside of your group
 \item Each group member should be responsible for a subset (indicate which question you do on the assignment)
-\item Writing answers/code should be your own (don't copy/paste)
-\item You can invoke the core modules I have written (as instructed), and can use LLMs
+\item Writing answers/code should be your own
+\item You can invoke the core modules I have written (as instructed)
 \end{itemize}
 \end{frame}
 
@@ -609,18 +638,35 @@ $$V^*(s) = \max_{a} \sum_{r,s'} p(r,s'|s,a) \cdot (r + \gamma V^*(s')) \mbox{ fo
 
 
 \begin{frame}
-\frametitle{Other RL Courses at Stanford}
-\begin{itemize}
-\item CS 234 (Emma Brunskill)
-\item CS 332 (Emma Brunskill)
-\item CS 224R (Chelsea Finn \& Karol Hausman)
-\item CS 422 (Nick Haber)
-\item AA 203 (Marco Pavone)
-\item AA 228/CS 238 (Mykel Kochenderfer)
-\item MS\&E 338 (Ben Van Roy)
-\item MS\&E 237/EE 277 (Ben Van Roy)
-\end{itemize}
+\frametitle{Related Courses at Stanford}
+
+\begingroup\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.27}
+\centering
+\begin{tabular}{@{}lll@{}}
+\textbf{Course} & \textbf{Primary Focus} & \textbf{Instructor} \\
+\midrule
+MS\&E 235A / EE 283 & MDP Theory & Van Roy \\
+AA 228 / CS 238 & Decisions under Uncertainty & Kochenderfer \\
+AA 229 / CS 239 & Advanced Sequential Decisions & Kochenderfer \\[3pt]
+CS 234 & Reinforcement Learning & Brunskill \\
+CS 224R & Deep RL & Finn / Hausman \\[3pt]
+AA 203 & Optimal / Learning Control & Pavone / Gammelli \\[3pt]
+\textbf{CME 241 / MS\&E 346} & \textbf{RL Foundations / Finance} & Rao \\
+MS\&E 342 & Stochastic Systems / Finance & Xu \\[3pt]
+MS\&E 338 / CS 338 & AI Alignment & Van Roy \\
+\end{tabular}\par
+\endgroup
+
+\vspace{0.22cm}
+\begin{center}
+\footnotesize
+\emph{Not currently offered: CS 332; MS\&E 235B / EE 383}
+\end{center}
+
 \end{frame}
+
 
 \begin{frame}
 \frametitle{Salient/Distinguishing features of this Course}
